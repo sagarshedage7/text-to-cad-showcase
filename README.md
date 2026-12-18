@@ -1,6 +1,6 @@
 # Forge3D (text-to-cad): Real CAD Geometry from a Sentence, a Photo or a Drawing, Fully Offline
 
-<!-- add image: ![Forge3D hero infographic](images/hero-infographic.png) -->
+![Forge3D hero infographic](images/hero-infographic.png)
 <!-- Hero poster: CHALLENGE / SOLUTION / IMPACT layout. Left: engineer manually modelling a simple part from a sketch. Centre: a desktop app taking text, image or PDF input and producing a STEP solid via a local AI model with a retry loop. Right: validated STEP file with a JSON record, "100% local, no API keys". -->
 
 Ask a large language model to "write CAD code for a flange with six bolt holes" and you will usually get something that *looks* right and does not run. The code references functions that do not exist, forgets an import, or builds a solid that silently comes out empty.
@@ -77,7 +77,7 @@ flowchart TD
     OUT --> VIEW[Built-in 3D viewer]
 ```
 
-<!-- add image: ![Retry loop infographic](images/workflow-infographic.png) -->
+![Retry loop infographic](images/workflow-infographic.png)
 <!-- Infographic: circular self-correction loop: Prompt, Generate code, Run in sandbox, Validate STEP; a red "error" arrow returning to Prompt and a green "pass" arrow exiting to a STEP file and 3D viewer. -->
 
 ## Tech stack
